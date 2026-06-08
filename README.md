@@ -1,18 +1,11 @@
-## Getting Started
+##  Estructuras Dinamicas lineales 
+Nomnre: Sebastian Cabrera Lima.
+Curso: Estructura de datos Grupo 1 
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+1.- Implementacion de estructuras dinamicas lineales 
+En esyta seccion se implementaran las siguientes estructuras dinamicas lineales.
 
-## Folder Structure
-
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+- Listas enlazadas con LikedList.
+- Pilas con Stack y deque 
+-  Colas con Queue.
+![alt text]({11F45697-42C5-4281-8659-1E42AB0EC5B2}.png)
